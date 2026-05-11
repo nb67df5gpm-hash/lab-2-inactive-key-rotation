@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Generated reports (contain AWS account data — DO NOT COMMIT)
+inactive_key_analysis_report.json
+inactive_key_summary.csv
+
+# AWS credentials (safety net — never commit)
+.aws/
+credentials
+*.pem
+*.key
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
